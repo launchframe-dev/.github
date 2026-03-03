@@ -2,10 +2,12 @@
 
 **Ship your SaaS faster with production-ready infrastructure.**
 
-LaunchFrame is a B2B SaaS boilerplate that gives you everything you need to launch — multi-tenancy, subscriptions, CI/CD, and zero-downtime deploys — all running on a single affordable VPS ($7–20/mo). Skip months of infrastructure work and focus on building your product.
+LaunchFrame is a B2B SaaS boilerplate that gives you everything you need to launch — multi-tenancy, subscriptions, CI/CD, and zero-downtime deploys — all running on a single affordable VPS. Skip months of infrastructure work and focus on building your product.
 
 ## What's included
 
+- **CLI orchestrator** — Scaffold and configure a new project in minutes
+- **Single VPS deployment** — Full stack on one affordable server, no cloud complexity
 - **Multi-tenancy** — Project-based isolation with per-tenant data separation
 - **Subscriptions & credits** — Hybrid monetization via Polar.sh
 - **Feature guards** — Database-driven flags with frontend hooks and backend decorators
